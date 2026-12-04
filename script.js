@@ -4,9 +4,9 @@ async function copyCard(){
 
  try{
 
-  await navigator.clipboard.writeText("0000000000000000");
+  await navigator.clipboard.writeText("4449 9451 0345 8623");
 
-  status.textContent = "Nümunə nömrə kopyalandı.";
+  status.textContent = "kart nömrəsi kopyalandı.";
 
  }catch(e){
 
